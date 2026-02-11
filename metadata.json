@@ -1,0 +1,7 @@
+{
+  "name": "CheckReality AI",
+  "description": "A professional AI detection platform for text, images, and videos using Gemini's multimodal capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
